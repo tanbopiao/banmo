@@ -10,7 +10,7 @@ on:
           
 jobs:
   pre-commit-check:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     environment: pre-commit
     steps:
     - name: Checkout Source Code
