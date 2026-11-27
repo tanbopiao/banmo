@@ -1,6 +1,6 @@
 # Acknowledgments
 
-This revival exists because **181 people** built here before the lights went out.
+This revival — **Banmo (班墨)**, named for Lu Ban and Mozi, the master craftsmen who codified the craft — exists because **181 people** built here before the lights went out.
 
 The upstream repository — [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) — collected **154 open pull requests and 13 open issues** with no merge since 2026-01-21. The community kept showing up; the maintainers didn't. Every name below is part of this fork's DNA.
 
