@@ -1,0 +1,13 @@
+# NOTICE
+
+This project is a community revival fork of MetaGPT by FoundationAgents
+(https://github.com/FoundationAgents/MetaGPT), last upstream commit on the
+main branch 2026-01-21.
+
+The original work is licensed under the MIT License (Copyright (c) 2024
+Chenglin Wu), preserved unchanged in the LICENSE file. This fork is
+distributed under the same MIT terms. All absorbed community contributions
+are credited in ACKNOWLEDGMENTS.md and mapped to their source in
+docs/ABSORPTION-LEDGER.md.
+
+This fork is not affiliated with or endorsed by FoundationAgents.
