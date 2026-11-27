@@ -174,7 +174,9 @@ def merge_dict(dicts: Iterable[Dict]) -> Dict:
     """Merge multiple dicts into one, with the latter dict overwriting the former"""
     result = {}
     for dictionary in dicts:
-        result.update(dictionary)
+        # Skip None entries (e.g. yaml.safe_load on an empty config file) and empty dicts.
+        if dictionary:
+            result.update(dictionary)
     return result
 
 
