@@ -10,3 +10,4 @@
 ## Publication record (append-only)
 
 - **2026-11-28** — 收编启动（宗源令「按之前的流程标准化收编」）：本地克隆上游快照（main 至 11cdf466），数据快照全量落档（154 PR / 13 issues / 100 contributors），分诊矩阵 v1.0 完成（154 PR 全处置：安全 8 / 修复 59 / 簇 23 / 功能 31 / 文档 7 / 重构 5 / 测试 1 / 观察 14 / 拒绝 6），致谢名单生成（181 位共建者）。定名候宗源核字；公开上站候宗源当次令。
+- **2026-11-28** — 定名核字与上站（宗源令「班墨，全上」）：复活仓名核字 **Banmo (班墨)**——典出鲁班、墨子匠作双祖，墨家为史上第一个以严密规约约束的工程组织；README / ACKNOWLEDGMENTS / NOTICE 三处落名（commit 8c47771a）。公开仓 **tanbopiao/banmo** 创建并推送 main（8c47771a），topics 8 枚（agent-framework / community / llm-agents / meta-gpt / mit-license / multi-agent / open-source / revival）。上游邀约与对外社区触达未含在本令内，候宗源当次令。
