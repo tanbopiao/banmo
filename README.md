@@ -2,6 +2,12 @@
 
 **A community revival of [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) — where the community's fixes finally merge.**
 
+> ### ⚠️ Successor notice — the upstream is alive again
+>
+> **MetaGPT has moved to the [FoundationAgents](https://github.com/FoundationAgents) organization and is under active development again** (commits resumed on `main`). Per this revival's community-first promise — *when the community has a living home, the revival folds in* — **Banmo now serves as a legacy-compatibility maintenance branch only**.
+>
+> **All new development, pull requests and bug reports should go to the upstream: [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT).** Banmo keeps the frozen snapshot buildable for users who depend on it, and the [ACKNOWLEDGMENTS.md](ACKNOWLEDGMENTS.md) roll stays up as a thank-you letter to the 181 contributors whose work waited in the queue.
+
 > The name *Banmo* (班墨) honors Lu Ban and Mozi, the two master craftsmen of ancient China — and the Mohist school, history's first engineering organization bound by strict shared protocols. MetaGPT gave agents SOPs; Banmo keeps the workshop running. The upstream collected **154 open pull requests and 13 open issues**. The last merge on the main branch was **2026-01-21** — ten months of silence, with the community still filing fixes the very week this fork was cut. This fork exists to land them.
 
 ## Why this fork
