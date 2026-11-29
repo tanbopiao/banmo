@@ -1,5 +1,8 @@
 # 班墨 (Banmo)
 
+![upstream](https://github.com/FoundationAgents/MetaGPT) · license `MIT` · community preservation fork
+
+
 **A community revival of [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) — where the community's fixes finally merge.**
 
 > ### ⚠️ Successor notice — the upstream is alive again
