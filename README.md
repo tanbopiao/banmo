@@ -3,6 +3,7 @@
 ![upstream](https://github.com/FoundationAgents/MetaGPT) · license `MIT` · community preservation fork
 
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 **A community revival of [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) — where the community's fixes finally merge.**
 
 > ### ⚠️ Successor notice — the upstream is alive again
